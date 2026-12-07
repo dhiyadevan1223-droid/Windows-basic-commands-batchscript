@@ -113,6 +113,7 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 <img width="358" height="158" alt="image" src="https://github.com/user-attachments/assets/ec4b61a9-3b03-4760-b8ec-6f915c5a6a0b" />
 
+
 Write a batch script to check whether a file named sample.txt exists in the current directory. If the file exists, display the message sample.txt exists. Otherwise, display sample.txt does not exist. Pause the script at the end to view the result.
 
 Instructions:
@@ -124,6 +125,7 @@ Expected Output (if the file exists):
 ## OUTPUT
 
 <img width="394" height="89" alt="image" src="https://github.com/user-attachments/assets/bc1ee5fa-3a06-4c1b-b26e-9525cf06b996" />
+
 Write a batch script that displays a simple menu with three options:
 Say Hello – Displays the message Hello, World!
 Create a File – Creates a file named newfile.txt with the content This is a new file
